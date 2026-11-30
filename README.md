@@ -57,13 +57,13 @@ Good to know:
 
 **With the Marketplace (Home Assistant 2026.11 and newer, recommended)**
 
-**[Open Rabot Energy in the Marketplace](https://my.home-assistant.io/redirect/marketplace_repository/?owner=rabotcharge&repository=ha-rabot-energy&category=integration)**
+**[Open Rabot Energy in the Marketplace](https://my.home-assistant.io/redirect/marketplace_repository/?owner=RabotEnergy&repository=ha-rabot-energy&category=integration)**
 
 Or by hand:
 
 1. Settings > **Marketplace**. On the first visit, read and accept the notice about community
    content.
-2. *Add from link* > enter `rabotcharge/ha-rabot-energy` > *Add*. Adding a repository by link needs
+2. *Add from link* > enter `RabotEnergy/ha-rabot-energy` > *Add*. Adding a repository by link needs
    a GitHub connection; the Marketplace asks you to sign in with GitHub (no access to your private
    repositories or write access is requested).
 3. Open **Rabot Energy** > *Install*.
@@ -71,12 +71,12 @@ Or by hand:
 
 **With HACS (Home Assistant before 2026.11)**
 
-[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=rabotcharge&repository=ha-rabot-energy&category=integration)
+[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=RabotEnergy&repository=ha-rabot-energy&category=integration)
 
 Or by hand:
 
 1. HACS > three-dot menu (top right) > *Custom repositories*.
-2. Repository `https://github.com/rabotcharge/ha-rabot-energy`, type *Integration* > *Add*.
+2. Repository `https://github.com/RabotEnergy/ha-rabot-energy`, type *Integration* > *Add*.
 3. Search HACS for **Rabot Energy** > *Download*.
 4. Restart Home Assistant (Settings > System > three-dot menu > *Restart Home Assistant*).
 
