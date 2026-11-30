@@ -3,10 +3,10 @@
   "name": "Rabot Energy",
   "codeowners": [],
   "config_flow": true,
-  "documentation": "https://github.com/rabotcharge/ha-rabot-energy",
+  "documentation": "https://github.com/RabotEnergy/ha-rabot-energy",
   "integration_type": "service",
   "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/rabotcharge/ha-rabot-energy/issues",
+  "issue_tracker": "https://github.com/RabotEnergy/ha-rabot-energy/issues",
   "loggers": [
     "rabot_energy"
   ],
